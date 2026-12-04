@@ -1,0 +1,6 @@
+site_name: Small Business Website Playbook
+site_description: A step by step playbook for planning, building and launching a website for a local business.
+nav:
+  - Home: index.md
+  - Planning the pages: pages.md
+  - Building and launching: launch.md
